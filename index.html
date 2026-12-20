@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محمد عبدالعال العشري | محامٍ في القضايا المدنية</title>
+<meta name="claude:search" content="موقع تعريفي بالعربية لمحامٍ حر متخصص في القضايا المدنية بخبرة عشر سنوات. يعرض نبذة عن المحامي وخدماته ومراحل العمل على القضية ووسائل التواصل بالهاتف والواتساب. تصميم هادئ باللون الأزرق الداكن والذهبي، يشبه مواقع مكاتب المحاماة.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Amiri:wght@700&display=swap">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#14213d; --muted:#4d5670; --line:#dcd8cc;
+  --navy:#14213d; --navy-ink:#f6f4ef; --gold:#a8782a; --gold-soft:#e9d8b4;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1626; --surface:#18223a; --ink:#eef0f6; --muted:#aab2c8; --line:#2b3654;
+    --navy:#0a101d; --navy-ink:#f3efe4; --gold:#d4a55a; --gold-soft:#3a2f18;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1626; --surface:#18223a; --ink:#eef0f6; --muted:#aab2c8; --line:#2b3654;
+  --navy:#0a101d; --navy-ink:#f3efe4; --gold:#d4a55a; --gold-soft:#3a2f18;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",Tahoma,Arial,sans-serif;line-height:1.9;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{background:var(--navy);color:var(--navy-ink)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
+nav .brand{font-family:"Amiri",serif;font-size:22px;font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;opacity:.88}
+nav a:hover{opacity:1;color:var(--gold-soft)}
+.hero{padding:64px 0 84px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.hero h1{font-family:"Amiri",serif;font-size:clamp(34px,6vw,60px);line-height:1.35;margin:0 0 18px;font-weight:700}
+.hero p{margin:0 0 28px;max-width:52ch;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--gold)}
+.btn.primary{background:var(--gold);color:#14110a}
+.btn.ghost{color:var(--navy-ink)}
+.btn:hover{filter:brightness(1.1)}
+.years{border:2px solid var(--gold);padding:34px 24px;text-align:center;border-radius:2px}
+.years b{display:block;font-family:"Amiri",serif;font-size:96px;line-height:1;color:var(--gold)}
+.years span{font-size:18px}
+section{padding:68px 0}
+h2{font-family:"Amiri",serif;font-size:34px;margin:0 0 10px;line-height:1.4}
+.lead{color:var(--muted);margin:0 0 34px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--gold);padding:22px 24px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:16px;max-width:720px}
+.steps li{counter-increment:s;position:relative;padding-inline-start:60px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--navy-ink);display:grid;place-items:center;font-weight:800}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:16px}
+.contact{background:var(--navy);color:var(--navy-ink);text-align:center}
+.contact h2{color:var(--navy-ink)}
+.contact .lead{color:var(--navy-ink);opacity:.85;margin-inline:auto}
+.phone{display:block;direction:ltr;font-size:clamp(30px,6vw,52px);font-weight:800;color:var(--gold);text-decoration:none;margin:10px 0 26px;letter-spacing:1px}
+.contact .btns{justify-content:center}
+footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin-top:26px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.years b{font-size:72px}section{padding:50px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="القائمة الرئيسية">
+      <a class="brand" href="#top">محمد العشري <small style="font-size:14px;font-family:Cairo,sans-serif;opacity:.8">المحامي</small></a>
+      <ul>
+        <li><a href="#about">نبذة</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#process">آلية العمل</a></li>
+        <li><a href="#contact">تواصل معي</a></li>
+      </ul>
+    </nav>
+    <div class="hero" id="top">
+      <div>
+        <h1>حقك يحتاج محاميًا يعرف الطريق إليه</h1>
+        <p>محامٍ حر متخصص في القضايا المدنية. أتابع قضيتك من أول استشارة حتى صدور الحكم وتنفيذه، بوضوح في الرأي وصدق في التقدير.</p>
+        <div class="btns">
+          <a class="btn primary" href="tel:+201002031004">اتصل الآن</a>
+          <a class="btn ghost" href="https://wa.me/201002031004" rel="noopener">راسلني على واتساب</a>
+        </div>
+      </div>
+      <div class="years" aria-label="عشر سنوات من الخبرة"><b>10</b><span>سنوات من العمل في القضايا المدنية</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>نبذة عني</h2>
+    <p class="lead">أنا محمد عبدالعال العشري، محامٍ حر أعمل في القضايا المدنية منذ عشر سنوات. أؤمن أن العميل يستحق أن يفهم موقفه القانوني كاملًا قبل أن يقرر، لذلك أشرح لكل موكّل نقاط القوة والمخاطر بلغة واضحة، وأتابع قضيته بنفسي.</p>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>مجالات العمل</h2>
+    <p class="lead">أتولى القضايا المدنية بمختلف أنواعها، ومن أبرزها:</p>
+    <div class="grid">
+      <div class="card"><h3>العقود</h3><p>مراجعة العقود وصياغتها، والمطالبة بتنفيذها أو فسخها عند الإخلال.</p></div>
+      <div class="card"><h3>الإيجارات</h3><p>منازعات الإيجار بين المالك والمستأجر، والإخلاء والمطالبة بالأجرة.</p></div>
+      <div class="card"><h3>التعويضات</h3><p>دعاوى التعويض عن الأضرار المادية والمعنوية.</p></div>
+      <div class="card"><h3>الملكية والعقارات</h3><p>منازعات الحيازة والملكية، وصحة ونفاذ عقود البيع.</p></div>
+      <div class="card"><h3>الديون والمطالبات</h3><p>تحصيل المبالغ المستحقة، والإنذارات الرسمية، ودعاوى الأداء.</p></div>
+      <div class="card"><h3>الاستشارات القانونية</h3><p>رأي قانوني واضح في موقفك قبل أن تدخل أي نزاع.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>كيف أعمل على قضيتك</h2>
+    <p class="lead">خطوات واضحة، حتى تعرف دائمًا أين وصلت قضيتك.</p>
+    <ol class="steps">
+      <li><b>استشارة أولى</b><span>أسمع تفاصيل المشكلة وأطلع على المستندات.</span></li>
+      <li><b>تقييم الموقف</b><span>أبيّن لك الموقف القانوني والخيارات المتاحة بصراحة.</span></li>
+      <li><b>الاتفاق على العمل</b><span>نتفق على نطاق التوكيل والأتعاب قبل البدء.</span></li>
+      <li><b>المتابعة أمام المحكمة</b><span>أعدّ المذكرات وأحضر الجلسات وأوافيك بكل جديد.</span></li>
+      <li><b>الحكم والتنفيذ</b><span>أتابع تنفيذ الحكم حتى يصل الحق إلى صاحبه.</span></li>
+    </ol>
+    <p class="note">المعلومات في هذا الموقع للتعريف فقط، ولا تغني عن استشارة قانونية متخصصة في قضيتك.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>تواصل معي</h2>
+    <p class="lead">اتصل أو أرسل رسالة على واتساب، وسأرد عليك لتحديد موعد الاستشارة.</p>
+    <a class="phone" href="tel:+201002031004">01002031004</a>
+    <div class="btns">
+      <a class="btn primary" href="tel:+201002031004">اتصال هاتفي</a>
+      <a class="btn ghost" href="https://wa.me/201002031004" rel="noopener">واتساب</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© محمد عبدالعال العشري، محامٍ حر. جميع الحقوق محفوظة.</div></footer>
+</body>
+</html>
