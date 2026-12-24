@@ -151,7 +151,7 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
         <p>مكتب محاماة متخصص في القضايا المدنية. نتابع قضيتكم من أول استشارة حتى صدور الحكم وتنفيذه، بوضوح في الرأي وصدق في التقدير.</p>
         <div class="btns">
           <a class="btn primary" href="tel:+201002031004" aria-label="الاتصال بمكتب المحامي محمد العشري على 01002031004">اتصلوا الآن</a>
-          <a class="btn ghost" href="whatsapp://send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" aria-label="فتح محادثة مع مكتب المحامي على واتساب">راسلنا على واتساب</a>
+          <a class="btn ghost" href="https://web.whatsapp.com/send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" data-app-link="whatsapp://send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" aria-label="فتح محادثة مع مكتب المحامي على واتساب">راسلنا على واتساب</a>
         </div>
       </div>
       <div class="years" aria-label="عشر سنوات من الخبرة"><b>10</b><span>سنوات من العمل في القضايا المدنية</span></div>
@@ -209,7 +209,7 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
     <a class="phone" href="tel:+201002031004" aria-label="الاتصال بالمحامي محمد العشري على 01002031004">01002031004</a>
     <div class="btns">
       <a class="btn primary" href="tel:+201002031004" aria-label="الاتصال بمكتب المحامي محمد العشري">اتصال هاتفي</a>
-      <a class="btn ghost" href="whatsapp://send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" aria-label="فتح محادثة مع مكتب المحامي على واتساب">واتساب</a>
+      <a class="btn ghost" href="https://web.whatsapp.com/send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" data-app-link="whatsapp://send?phone=201002031004&amp;text=نريد%20الاستشارة%20القانونية" aria-label="فتح محادثة مع مكتب المحامي على واتساب">واتساب</a>
       <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61598090901284" target="_blank" rel="noopener" aria-label="زيارة صفحة مكتب المحامي محمد العشري على فيسبوك">صفحتنا على فيسبوك</a>
     </div>
   </div>
@@ -217,5 +217,14 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
 </main>
 
 <footer><div class="wrap">© مكتب محمد العشري المحامي. جميع الحقوق محفوظة.</div></footer>
+<script>
+const isMobileDevice = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+if (isMobileDevice) {
+  document.querySelectorAll("[data-app-link]").forEach(link => {
+    link.href = link.dataset.appLink;
+  });
+}
+</script>
 </body>
 </html>
