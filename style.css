@@ -7,4 +7,8 @@ h1,h2{line-height:1.4}h1{margin:0 0 12px}h2{font-size:22px;margin-top:26px}
 ul{padding-inline-start:22px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-block;padding:11px 24px;border:2px solid var(--gold);border-radius:4px;color:var(--ink);background:var(--gold);text-decoration:none;font-weight:700}
 .btn:last-child{background:transparent}
+.floating-whatsapp{position:fixed;inset-inline-end:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:1000;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff!important;box-shadow:0 8px 24px rgba(18,52,33,.28);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.floating-whatsapp:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,52,33,.34)}
+.floating-whatsapp svg{width:30px;height:30px;fill:currentColor}
+@media(max-width:420px){.floating-whatsapp{inset-inline-end:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:54px;height:54px}}
 @media(max-width:760px){.detail-page{margin:0;padding:28px 20px}.actions,.btn{width:100%}.btn{text-align:center}}
